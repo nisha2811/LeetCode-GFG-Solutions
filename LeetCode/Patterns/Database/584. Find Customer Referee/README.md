@@ -1,6 +1,6 @@
 # 📝 584. Find Customer Referee (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/find-customer-referee/?envType=study-plan-v2&envId=top-sql-50)
+🔗 [Problem Link](https://leetcode.com/problems/find-customer-referee/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-SQL-blue)
 
@@ -14,8 +14,6 @@ Database
 ---
 
 ### 📜 Problem Description
-
-![image](https://www.google.com/s2/favicons?domain=google.com&sz=32) Google ![image](https://www.google.com/s2/favicons?domain=microsoft.com&sz=32) Microsoft ![image](https://www.google.com/s2/favicons?domain=amazon.com&sz=32) Amazon ![image](https://www.google.com/s2/favicons?domain=bloomberg.com&sz=32) Bloomberg ![image](https://www.google.com/s2/favicons?domain=meta.com&sz=32) Meta
 
 Table:  `Customer`
 
