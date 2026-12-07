@@ -1,14 +1,14 @@
-import java.util.Scanner;
+import java.util.*;
 
-class GFG {
-    public static void main(String[] args) {
+class GFG 
+{
+    public static void main(String args[]) 
+    {
         Scanner sc = new Scanner(System.in);
-        boolean a;
-
-        // code here
-        a = sc.nextBoolean();
+        String num = sc.nextLine();
         
-        // Printing numeric representation
-        System.out.print(a ? 1 : 0);
+        // code here
+        int a = Integer.parseInt(num);
+        System.out.println(a*2);
     }
 }
