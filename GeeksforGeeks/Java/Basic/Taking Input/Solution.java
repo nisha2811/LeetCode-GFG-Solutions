@@ -1,12 +1,11 @@
-Taking Input
-
-
 import java.util.Scanner;
 
-class GFG {
-    public static void main(String[] args) {
-
+class GFG 
+{
+    public static void main(String[] args)
+     {
         Scanner sc = new Scanner(System.in);
+        
         String s;
         int n;
         float f;
