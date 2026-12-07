@@ -1,0 +1,37 @@
+# 📝 Evaluate Formulae (GeeksforGeeks)
+
+🔗 [Problem Link](https://www.geeksforgeeks.org/problems/evaluate-formulae--133849/1)
+
+![Difficulty](https://img.shields.io/badge/Difficulty-Basic-blue) ![Language](https://img.shields.io/badge/Language-Java-blue)
+
+### 💡 Tags
+python-operators, CPP, Java, C
+
+### 🚀 Performance
+- **Runtime:** Successfully Evaluated
+- **Memory:** N/A
+
+---
+
+### 📜 Problem Description
+
+Given four inputs that are stored in variables  **a, b, c,**  and  **d.** You need to write an expression to evaluate the following formula. Use integer division. The expression should be a single statement.
+
+![image](https://media.geeksforgeeks.org/img-practice/prod/addEditProblem/927564/Web/Other/blobid0_1777548660.png)
+
+**Examples:**
+
+```
+Input: a = 10, b = 4, c = 7, d = 9
+Output: 11
+Explanation: 10 + 4 = 14, 14 // 7 = 2(Python) or 14 / 7 = 2(Java or CPP or C), 2 + 9 = 11.
+```
+
+```
+Input: a = 5, b = 6, c = 8, d = 9
+Output: 10
+Explanation: 5 + 6 = 11, 11 // 8 = 1(Python) or 11 / 7 = 1(Java or CPP or C), 1 + 9 = 10.
+
+```
+
+**Constraints:** 1 ≤ a, b, c, d ≤ 100
