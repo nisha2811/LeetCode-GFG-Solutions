@@ -1,6 +1,6 @@
 # 📝 196. Delete Duplicate Emails (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/delete-duplicate-emails/solutions/6627006/master-the-sql-trick-to-instantly-remove-t1yc/)
+🔗 [Problem Link](https://leetcode.com/problems/delete-duplicate-emails/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-SQL-blue)
 
