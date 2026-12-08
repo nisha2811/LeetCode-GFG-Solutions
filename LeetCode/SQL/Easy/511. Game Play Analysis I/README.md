@@ -1,6 +1,6 @@
 # 📝 511. Game Play Analysis I (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/game-play-analysis-i)
+🔗 [Problem Link](https://leetcode.com/problems/game-play-analysis-i/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-SQL-blue)
 
