@@ -1,6 +1,6 @@
 # 📝 196. Delete Duplicate Emails (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/delete-duplicate-emails/solutions/)
+🔗 [Problem Link](https://leetcode.com/problems/delete-duplicate-emails/solutions/8637277/196-delete-duplicate-emails-solution-by-owg43/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-SQL-blue)
 
@@ -8,7 +8,7 @@
 Database
 
 ### 🚀 Performance
-- **Runtime:** Successfully Evaluated
+- **Runtime:** N/A
 - **Memory:** N/A
 
 ---
