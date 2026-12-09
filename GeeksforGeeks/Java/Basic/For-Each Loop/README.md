@@ -28,9 +28,9 @@ Output:
 4
 5
 Explanation: All integers of the array are printed on a new line using a for-each loop.
-```
 
 ```
+
 Input: arr[] = [100]
 Output:
 100

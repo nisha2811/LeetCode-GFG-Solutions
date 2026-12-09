@@ -1,8 +1,11 @@
 # 📝 Problem Solved Successfully (GeeksforGeeks)
 
-🔗 [Problem Link](https://www.geeksforgeeks.org/problems/java-loops-set-11726/1)
+🔗 [Problem Link](https://www.geeksforgeeks.org/problems/print-numbers-with-specific-conditions/1)
 
-![Difficulty](https://www.geeksforgeeks.org/problems/print-numbers-with-specific-conditions/1) ![Language](https://img.shields.io/badge/Language-Java-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Basic-blue) ![Language](https://img.shields.io/badge/Language-Java-blue)
+
+### 💡 Tags
+CPP, Java, python, JavaScript, C#
 
 ### 💡 Tags
 CPP, Java, python, JavaScript, C#
