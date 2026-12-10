@@ -13,5 +13,20 @@ class Solution
         }
         Collections.reverse(list);
         return list.get(0);
+
+        // while(n >= 10)
+        // {
+        //     n = n/10;
+        // }
+        // return n;
+        
+        
+        // int last = 0;
+        // while(n > 0)
+        // {
+        //     last = n % 10;
+        //     n = n/10;
+        // }
+        // return last;
     }
 }
