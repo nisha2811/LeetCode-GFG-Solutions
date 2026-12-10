@@ -1,21 +1,31 @@
-class Solution
+import java.util.*;
+
+class Solution 
 {
-    public int nthDay(int d, int n)
+    public int firstDigit(int n)
     {
         // code here
-        int back = n % 7;
-        int result = (d - back + 7) % 7;
-        return result;
+        List<Integer> list = new ArrayList<>();
+        while(n > 0)
+        {
+            list.add(n % 10);
+            n /= 10;
+        }
+        Collections.reverse(list);
+        return list.get(0);
         
-        // n = n % 7;
-        // int result = d - n;
-        // if(result >= 0)
+        // while(n >= 10)
         // {
-        //     return result;
+        //     n = n/10;
         // }
-        // else
+        // return n;
+        
+        // int last = 0;
+        // while(n > 0)
         // {
-        //     return (result + 7) % 7;
+        //     last = n % 10;
+        //     n = n/10;
         // }
+        // return last;
     }
 }
