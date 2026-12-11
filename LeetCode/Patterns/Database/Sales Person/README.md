@@ -1,6 +1,6 @@
 # 📝 Sales Person (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/sales-person/)
+🔗 [Problem Link](https://leetcode.com/problems/sales-person)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-SQL-blue)
 
