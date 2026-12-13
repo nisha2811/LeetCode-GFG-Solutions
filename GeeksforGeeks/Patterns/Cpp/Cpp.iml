@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/Bitwise Operators" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Bitwise Shift Operators" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Compare Two Numbers" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Data Types" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Even Odd Game" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Find if ve -ve or 0" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/For-Each Loop" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Function With Arguments" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Function With No Arguments" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Function With Return" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Kth call" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Print With Space" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Print with New Line" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Print with Quotes" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Scientific Format" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Start Coding" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Type Conversion" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Vowel or Not" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/GeeksforGeeks/Patterns/Arrays/Arrays.iml" filepath="$PROJECT_DIR$/GeeksforGeeks/Patterns/Arrays/Arrays.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GeeksforGeeks/Java/Basic/Basic.iml" filepath="$PROJECT_DIR$/GeeksforGeeks/Java/Basic/Basic.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GeeksforGeeks/Patterns/Cpp/Cpp.iml" filepath="$PROJECT_DIR$/GeeksforGeeks/Patterns/Cpp/Cpp.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GeeksforGeeks/Patterns/Cpp-control-flow/Cpp-control-flow.iml" filepath="$PROJECT_DIR$/GeeksforGeeks/Patterns/Cpp-control-flow/Cpp-control-flow.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GeeksforGeeks/Java/Easy/Easy.iml" filepath="$PROJECT_DIR$/GeeksforGeeks/Java/Easy/Easy.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LeetCode/Patterns/Hash Map &amp; Hashing/Hash Map &amp; Hashing.iml" filepath="$PROJECT_DIR$/LeetCode/Patterns/Hash Map &amp; Hashing/Hash Map &amp; Hashing.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LeetCode/Java/LeetCode.iml" filepath="$PROJECT_DIR$/LeetCode/Java/LeetCode.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/LeetCode-GFG-Solutions.iml" filepath="$PROJECT_DIR$/.idea/LeetCode-GFG-Solutions.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GeeksforGeeks/Patterns/Math &amp; Number Theory/Math &amp; Number Theory.iml" filepath="$PROJECT_DIR$/GeeksforGeeks/Patterns/Math &amp; Number Theory/Math &amp; Number Theory.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GeeksforGeeks/Java/Medium/Medium.iml" filepath="$PROJECT_DIR$/GeeksforGeeks/Java/Medium/Medium.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GeeksforGeeks/Patterns/Operators/Operators.iml" filepath="$PROJECT_DIR$/GeeksforGeeks/Patterns/Operators/Operators.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GeeksforGeeks/Patterns/Java/Patterns.iml" filepath="$PROJECT_DIR$/GeeksforGeeks/Patterns/Java/Patterns.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GeeksforGeeks/Patterns/Prefix Sum/Prefix Sum.iml" filepath="$PROJECT_DIR$/GeeksforGeeks/Patterns/Prefix Sum/Prefix Sum.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GeeksforGeeks/Patterns/Python-conditionals/Python-conditionals.iml" filepath="$PROJECT_DIR$/GeeksforGeeks/Patterns/Python-conditionals/Python-conditionals.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GeeksforGeeks/Patterns/Python-io/Python-io.iml" filepath="$PROJECT_DIR$/GeeksforGeeks/Patterns/Python-io/Python-io.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GeeksforGeeks/Patterns/Python-loops/Python-loops.iml" filepath="$PROJECT_DIR$/GeeksforGeeks/Patterns/Python-loops/Python-loops.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GeeksforGeeks/Patterns/Python-operators/Python-operators.iml" filepath="$PROJECT_DIR$/GeeksforGeeks/Patterns/Python-operators/Python-operators.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LeetCode/Patterns/Strings/Strings.iml" filepath="$PROJECT_DIR$/LeetCode/Patterns/Strings/Strings.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GeeksforGeeks/Patterns/Strings/Strings2.iml" filepath="$PROJECT_DIR$/GeeksforGeeks/Patterns/Strings/Strings2.iml" />
+    </modules>
+  </component>
+</project>

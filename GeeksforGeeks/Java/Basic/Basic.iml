@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/AP Term" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Arithmetic Operators" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Array End Insert" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Array or List Traversal" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Binary to Decimal" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Bitwise Operators" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Bitwise Shift Operators" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Compare Two Numbers" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Concatenate Integers" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Day Before n Days" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Decision Making" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Decrement Array Values by 1" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Evaluate Formulae" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Find if ve -ve or 0" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/For-Each Loop" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Function With Arguments" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Function With No Arguments" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Function With Return" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/If Statement" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Input Boolean Value" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Last Digit of Number" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Learn to Comment" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Learning to be Precise" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Logical Operators" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Multiplication Table" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Print GFG n times" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Print With Separator" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Print With Space" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Print with New Line" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Print with Quotes" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Size of Array" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Start Coding" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Sum of Array" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Switch Statement" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Taking Input" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Type Cast And Double It" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Type Conversion" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Vowel or Not" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/While Loop" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
