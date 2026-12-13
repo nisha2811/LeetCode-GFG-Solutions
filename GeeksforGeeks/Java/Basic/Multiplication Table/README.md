@@ -1,4 +1,4 @@
-# 📝 Problem Solved Successfully (GeeksforGeeks)
+# 📝 Multiplication Table (GeeksforGeeks)
 
 🔗 [Problem Link](https://www.geeksforgeeks.org/problems/multiplication-table/1)
 

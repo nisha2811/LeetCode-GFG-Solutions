@@ -1,4 +1,4 @@
-# 📝 Type Conversion (GeeksforGeeks)
+# 📝 Type Cast And Double It (GeeksforGeeks)
 
 🔗 [Problem Link](https://www.geeksforgeeks.org/problems/typecast-and-double-it--153103/1)
 

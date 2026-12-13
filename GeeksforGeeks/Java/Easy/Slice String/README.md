@@ -1,4 +1,4 @@
-# 📝 Problem Solved Successfully (GeeksforGeeks)
+# 📝 Slice String (GeeksforGeeks)
 
 🔗 [Problem Link](https://www.geeksforgeeks.org/problems/slice-the-string--141628/1)
 

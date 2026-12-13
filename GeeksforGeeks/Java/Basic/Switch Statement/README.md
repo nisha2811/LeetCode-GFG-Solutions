@@ -1,4 +1,4 @@
-# 📝 Problem Solved Successfully (GeeksforGeeks)
+# 📝 Switch Statement (GeeksforGeeks)
 
 🔗 [Problem Link](https://www.geeksforgeeks.org/problems/switch-statement/1)
 

@@ -1,4 +1,4 @@
-# 📝 Problem Solved Successfully (GeeksforGeeks)
+# 📝 Check Consonants and Vowels (GeeksforGeeks)
 
 🔗 [Problem Link](https://www.geeksforgeeks.org/problems/consonants-and-vowels-check-java/1)
 

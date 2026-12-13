@@ -1,4 +1,4 @@
-# 📝 Problem Solved Successfully (GeeksforGeeks)
+# 📝 Break and Continue (GeeksforGeeks)
 
 🔗 [Problem Link](https://www.geeksforgeeks.org/problems/print-numbers-with-specific-conditions/1)
 

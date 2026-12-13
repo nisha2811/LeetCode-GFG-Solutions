@@ -1,4 +1,4 @@
-# 📝 Type Conversion (GeeksforGeeks)
+# 📝 Taking Input (GeeksforGeeks)
 
 🔗 [Problem Link](https://www.geeksforgeeks.org/problems/taking-input/1)
 

@@ -1,4 +1,4 @@
-# 📝 Problem Solved Successfully (GeeksforGeeks)
+# 📝 Day Before N Days (GeeksforGeeks)
 
 🔗 [Problem Link](https://www.geeksforgeeks.org/problems/days-before-n-days/1)
 
