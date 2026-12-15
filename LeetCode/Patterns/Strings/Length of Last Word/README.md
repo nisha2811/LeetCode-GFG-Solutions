@@ -1,6 +1,6 @@
 # 📝 Length of Last Word (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/length-of-last-word)
+🔗 [Problem Link](https://leetcode.com/problems/length-of-last-word/?envType=problem-list-v2&envId=string)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
