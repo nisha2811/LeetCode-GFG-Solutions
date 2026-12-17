@@ -1,6 +1,6 @@
 # 📝 Queries Quality and Percentage (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/queries-quality-and-percentage/)
+🔗 [Problem Link](https://leetcode.com/problems/queries-quality-and-percentage)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-SQL-blue)
 
@@ -8,7 +8,7 @@
 Database
 
 ### 🚀 Performance
-- **Runtime:** Successfully Evaluated
+- **Runtime:** N/A
 - **Memory:** N/A
 
 ---
