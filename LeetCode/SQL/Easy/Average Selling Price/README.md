@@ -1,6 +1,6 @@
 # 📝 Average Selling Price (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/average-selling-price/solutions/3872311/beats-82-easy-mysql-solution-round-sum-b-i6be/)
+🔗 [Problem Link](https://leetcode.com/problems/average-selling-price/solutions/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-SQL-blue)
 
