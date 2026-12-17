@@ -1,6 +1,6 @@
 # 📝 Average Selling Price (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/average-selling-price/solutions/)
+🔗 [Problem Link](https://leetcode.com/problems/average-selling-price/solutions/7015554/beats-100-average-selling-price-sql-solu-zct3/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-SQL-blue)
 
