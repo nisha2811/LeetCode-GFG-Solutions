@@ -17,6 +17,10 @@ class Solution
     public int removeFirst(LinkedList<Integer> l) 
     {
         // code here
+        if (l.isEmpty()) 
+        {
+            return -1;
+        }
         return l.removeFirst(); 
         // l.pollFirst();
     }
@@ -25,6 +29,10 @@ class Solution
     public int removeLast(LinkedList<Integer> l) 
     {
         // code here
+        if (l.isEmpty()) 
+        {
+            return -1;
+        }
         return l.removeLast(); 
         // l.pollLast();
     }
@@ -32,6 +40,10 @@ class Solution
     public int get(LinkedList<Integer> l, int index)
     {
         // code here
+        if (index < 0 || index >= l.size()) 
+        {
+            return -1;
+        }
         return l.get(index);
     }
 
